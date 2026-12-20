@@ -26,7 +26,7 @@ export default function Introduction() {
         if (currentLocale === 'ko') {
             return '해당 페이지는 DataScale 의 서버 호스팅 (Rocky 10), Docker Compose 와 Nextjs + kotlin BootSpring 구성으로 제작 되었습니다.';
         } else if (currentLocale === 'en') {
-            return 'This page was created using Cafe24 virtual hosting (Rocky OS), Docker Compose, and Nextjs + Kotlin BootSpring.';
+            return 'This page was created using DataScale hosting (Rocky 10), Docker Compose, and Nextjs + Kotlin BootSpring.';
         } else {
             return '해당 페이지는 DataScale 의 서버 호스팅 (Rocky 10), Docker Compose 와 Nextjs + kotlin BootSpring 구성으로 제작 되었습니다.';
         }
