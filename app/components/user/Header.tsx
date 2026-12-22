@@ -176,10 +176,9 @@ export default function Header() {
                                 {t('Backend Git')}
                             </a>
                         </li>
+                        {/*
                         <li className="relative py-10">
-                            {/* 우측 영역: 언어 선택 + 햄버거 버튼 */}
                             <div className="flex items-center gap-30">
-                                {/* 언어 드롭다운 */}
                                 <div className="relative" ref={dropdownRef}>
                                     <button
                                         onClick={() => setShowLanguageDropdown(!showLanguageDropdown)}
@@ -222,6 +221,7 @@ export default function Header() {
                                 </div>
                             </div>
                         </li>
+                        */}
                     </ul>
 
 
