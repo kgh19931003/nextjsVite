@@ -213,6 +213,7 @@ export default function Introduction() {
                     </div>
 
                     {/* 총 경력 요약 */}
+                    {/*
                     <motion.div
                         initial={{ opacity: 0, y: 20 }}
                         whileInView={{ opacity: 1, y: 0 }}
@@ -232,6 +233,7 @@ export default function Introduction() {
                             </p>
                         </div>
                     </motion.div>
+                    */}
                 </motion.div>
             </section>
 
